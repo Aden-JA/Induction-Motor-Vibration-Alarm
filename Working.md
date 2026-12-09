@@ -17,8 +17,6 @@ a_pk  = √2 · 1.414       = 2.00 m/s²   = 0.204 g
 V_pk  = 0.204 g × 100 mV/g (assumed sensor) = 20.4 mV peak
 ```
 
-Check the ISO limits in your own copy of the standard before relying on them.
-
 ## 2. Specification
 
 | Item | Value |
@@ -72,7 +70,7 @@ Check the ISO limits in your own copy of the standard before relying on them.
 
 ## 6. Results
 
-Both columns use a 50 Hz burst of 10 cycles starting at 0.5 s. "Model" is the Python behavioural model with ideal op-amps and a ±12 V comparator. "LTspice" values were read from plots with an accuracy of about ±0.05 V and ±1 ms.
+LTspice observations
 
 | Sensor amplitude | Model: V(f) peak | Model: alarm | LTspice |
 |---|---|---|---|
