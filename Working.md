@@ -78,7 +78,7 @@ Both columns use a 50 Hz burst of 10 cycles starting at 0.5 s. "Model" is the Py
 |---|---|---|---|
 | 10 mV | 0.98 V | none | no alarm |
 | 22 mV | 2.16 V | starts at 527 ms, ends at 3.49 s, 9 comparator pulses | alarm starts at about 526 ms, ends at about 3.50 s, 9 comparator pulses |
-| 50 mV | 4.91 V | starts at 504 ms, ends at 3.47 s, 10 comparator pulses | [fill] |
+| 50 mV | 4.91 V | starts at 504 ms, ends at 3.47 s, 10 comparator pulses | alarm starts at about 0.50 s, ends at about 3.48 s, 10 comparator pulses |
 
 What the results show:
 
